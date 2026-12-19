@@ -28,38 +28,41 @@ const weddingDay = localFont({
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Anxiety & Trauma Therapist in Santa Monica | Dr. Maya Reynolds, PsyD",
-  description: "Licensed clinical psychologist in Santa Monica, CA offering anxiety, trauma, EMDR and burnout therapy for adults. In-person sessions and secure California telehealth.",
+  title: "Manooj | Software Developer & QA Automation Engineer",
+  description:
+    "Software Developer & QA Automation Engineer with 3+ years of experience building scalable web applications, WordPress websites, Python automation & AI workflows, and Selenium/Cucumber test suites.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Anxiety & Trauma Therapist in Santa Monica | Dr. Maya Reynolds, PsyD",
-    description: "Licensed clinical psychologist in Santa Monica, CA offering anxiety, trauma, EMDR and burnout therapy for adults. In-person sessions and secure California telehealth.",
+    title: "Manooj | Software Developer & QA Automation Engineer",
+    description:
+      "3+ years of experience in full-stack development (Python/Flask, React, Next.js, SQL/Firebase), WordPress, automation/AI, and QA testing.",
     type: "website",
     url: SITE_URL,
-    siteName: "Dr. Maya Reynolds, PsyD",
+    siteName: "Manooj — Software Developer & QA Automation Engineer",
     images: [
       {
-        url: `${SITE_URL}/og-portrait-only.jpg`,
+        url: `${SITE_URL}/images/profile/manooj-og.jpg`,
         width: 800,
-        height: 800,
+        height: 1000,
         type: "image/jpeg",
-        alt: "Dr. Maya Reynolds, PsyD - Therapy in Santa Monica, CA",
+        alt: "Manooj — Software Developer & QA Automation Engineer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Anxiety & Trauma Therapist in Santa Monica | Dr. Maya Reynolds, PsyD",
-    description: "Licensed clinical psychologist in Santa Monica, CA offering anxiety, trauma, EMDR and burnout therapy for adults. In-person sessions and secure California telehealth.",
+    title: "Manooj | Software Developer & QA Automation Engineer",
+    description:
+      "3+ years of experience in full-stack development, WordPress, automation/AI, and QA testing.",
     images: [
       {
-        url: `${SITE_URL}/og-portrait-only.jpg`,
+        url: `${SITE_URL}/images/profile/manooj-og.jpg`,
         width: 800,
-        height: 800,
+        height: 1000,
         type: "image/jpeg",
-        alt: "Dr. Maya Reynolds, PsyD - Therapy in Santa Monica, CA",
+        alt: "Manooj — Software Developer & QA Automation Engineer",
       },
     ],
   },
@@ -73,94 +76,66 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["MedicalBusiness", "LocalBusiness"],
-      "@id": `${SITE_URL}/#practice`,
-      "name": "Dr. Maya Reynolds, PsyD",
-      "url": SITE_URL,
-      "image": `${SITE_URL}/images/profile/dr-maya-reynolds.png`,
-      "description": "Licensed clinical psychologist in Santa Monica, CA offering anxiety, trauma, EMDR and burnout therapy for adults. In-person sessions and secure California telehealth.",
-      "medicalSpecialty": ["ClinicalPsychology", "Psychiatric"],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "123th Street 45 W",
-        "addressLocality": "Santa Monica",
-        "addressRegion": "CA",
-        "postalCode": "90401",
-        "addressCountry": "US"
-      },
-      "areaServed": [
-        { "@type": "City", "name": "Santa Monica" },
-        { "@type": "State", "name": "California" }
-      ]
+      "@type": "Person",
+      "@id": `${SITE_URL}/#person`,
+      name: "Manooj",
+      jobTitle: "Software Developer & QA Automation Engineer",
+      url: SITE_URL,
+      image: `${SITE_URL}/images/profile/manooj-og.jpg`,
+      email: "mailto:gmanooj1@gmail.com",
+      telephone: "+91-6380866053",
+      sameAs: ["https://github.com/gmanooj", "https://manooj-portfolio-1921.web.app/"],
+      description:
+        "Software Developer & QA Automation Engineer with 3+ years of experience designing, building, and testing scalable web applications, backend systems, WordPress websites, and automation workflows.",
+      knowsAbout: [
+        "Python",
+        "Flask",
+        "React.js",
+        "Next.js",
+        "JavaScript",
+        "SQL",
+        "Firebase",
+        "WordPress",
+        "Selenium",
+        "Cucumber",
+        "PyAutoGUI",
+        "XPath",
+        "Chatbots",
+        "Voice-Enabled Interfaces",
+        "QA Automation",
+      ],
     },
-    {
-      "@type": "FAQPage",
-      "@id": `${SITE_URL}/#faq`,
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Where is your Santa Monica office, and do you offer telehealth?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "My office is at 123th Street 45 W, Santa Monica, CA 90401, a quiet, private space with natural light and an uncluttered feel. I also offer secure telehealth for clients located in California."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who do you typically work with?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Adults who feel overwhelmed by anxiety, stress, or the lingering effects of past experiences. Many are high-achieving, thoughtful entrepreneurs, creatives, and professionals who feel exhausted or stuck in overthinking."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is a therapy session with you like?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Warm, collaborative, and grounded. Sessions are structured enough to feel supportive, with space for reflection and depth, using CBT, EMDR, mindfulness-based practices, and body-oriented techniques."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do you approach trauma therapy and EMDR?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "I work with single-incident trauma and long-standing patterns from childhood, relationships, or chronic stress, paced carefully with an emphasis on safety and stabilization."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do we get started?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Reach out through the consultation booking form. Whether you choose in-person sessions in Santa Monica or telehealth in California, we can see together whether I'm a good fit."
-          }
-        }
-      ]
-    }
-  ]
+  ],
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${cormorant.variable} ${mulish.variable} ${weddingDay.variable}`}>
       <head>
-        <meta property="og:title" content="Anxiety & Trauma Therapist in Santa Monica | Dr. Maya Reynolds, PsyD" />
-        <meta property="og:description" content="Licensed clinical psychologist in Santa Monica, CA offering anxiety, trauma, EMDR and burnout therapy for adults. In-person sessions and secure California telehealth." />
+        <meta
+          property="og:title"
+          content="Manooj | Software Developer & QA Automation Engineer"
+        />
+        <meta
+          property="og:description"
+          content="3+ years of experience in full-stack development (Python/Flask, React, Next.js, SQL/Firebase), WordPress, automation/AI, and QA testing."
+        />
         <meta property="og:url" content={SITE_URL} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Dr. Maya Reynolds, PsyD" />
-        <meta property="og:image" content={`${SITE_URL}/og-portrait-only.jpg`} />
-        <meta property="og:image:secure_url" content={`${SITE_URL}/og-portrait-only.jpg`} />
+        <meta property="og:site_name" content="Manooj — Software Developer & QA Automation Engineer" />
+        <meta property="og:image" content={`${SITE_URL}/images/profile/manooj-og.jpg`} />
         <meta property="og:image:type" content="image/jpeg" />
-        <meta property="og:image:width" content="800" />
-        <meta property="og:image:height" content="800" />
-        <meta property="og:image:alt" content="Dr. Maya Reynolds, PsyD - Therapy in Santa Monica, CA" />
+        <meta property="og:image:alt" content="Manooj — Software Developer & QA Automation Engineer" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Anxiety & Trauma Therapist in Santa Monica | Dr. Maya Reynolds, PsyD" />
-        <meta name="twitter:description" content="Licensed clinical psychologist in Santa Monica, CA offering anxiety, trauma, EMDR and burnout therapy for adults. In-person sessions and secure California telehealth." />
-        <meta name="twitter:image" content={`${SITE_URL}/og-portrait-only.jpg`} />
+        <meta
+          name="twitter:title"
+          content="Manooj | Software Developer & QA Automation Engineer"
+        />
+        <meta
+          name="twitter:description"
+          content="3+ years of experience in full-stack development, WordPress, automation/AI, and QA testing."
+        />
+        <meta name="twitter:image" content={`${SITE_URL}/images/profile/manooj-og.jpg`} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

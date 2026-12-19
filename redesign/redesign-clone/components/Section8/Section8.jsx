@@ -6,107 +6,100 @@ import UnderlineLink from "@/components/common/UnderlineLink";
 export default function Section8({ className = "" }) {
   return (
     <section
-      id="specialties"
-      aria-label="Clinical Modalities"
+      id="services"
+      aria-label="What I Build and Deliver"
       className={`relative w-full bg-white overflow-hidden ${className}`}
     >
       <div className="w-full px-6 py-10 md:px-8 md:py-10 lg:px-0 lg:py-0">
         <div className="w-full">
           <div className="fluid-grid-sec8 w-full">
-
-            {/* Left Title "My Therapy Methods Include…" */}
             <div className="sec8-title-block">
               <div className="h-full flex flex-col justify-start md:justify-center">
                 <h2 className="font-heading font-light text-[30px] sm:text-[36px] md:text-[39.2px] leading-[1.32] tracking-[-0.01em] text-ink m-0">
-                  My Therapy Methods Include…
+                  What I Build &amp; Deliver…
                 </h2>
               </div>
             </div>
 
-            {/* Modality Item 1: Cognitive Behavioral Therapy (CBT) */}
             <div className="sec8-card-1 flex flex-col items-start py-4 md:py-2">
               <div>
                 <h3 className="font-heading font-light text-[20px] sm:text-[22px] md:text-[25px] leading-[1.3] text-ink mb-[10px]">
-                  Cognitive Behavioral Therapy (CBT)
+                  Full-Stack Web Applications
                 </h3>
                 <p className="font-body font-light text-[14px] sm:text-[15px] md:text-[16px] leading-[1.75] text-ink m-0">
-                  Practical tools to understand how your thoughts, emotions, and stress connect, and to ease worry and overthinking.
+                  End-to-end development using Python (Flask), React, Next.js, JavaScript, and SQL/Firebase—from responsive frontends and API integrations to backend architecture, database design, and deployment.
                 </p>
               </div>
               <div className="mt-3 md:mt-4 pt-1">
                 <UnderlineLink
-                  href="#approach"
-                  aria-label="Learn more about Cognitive Behavioral Therapy (CBT)"
+                  href="#contact"
+                  aria-label="Inquire about full-stack web application development"
                   className="text-primary text-[12.5px] sm:text-[13px] tracking-[0.1em] uppercase"
                 >
-                  Learn more
+                  Let&apos;s build
                 </UnderlineLink>
               </div>
             </div>
 
-            {/* Modality Item 2: Body-Oriented Techniques */}
             <div className="sec8-card-2 flex flex-col items-start py-4 md:py-2">
               <div>
                 <h3 className="font-heading font-light text-[20px] sm:text-[22px] md:text-[25px] leading-[1.3] text-ink mb-[10px]">
-                  Body-Oriented Techniques
+                  WordPress Development
                 </h3>
                 <p className="font-body font-light text-[14px] sm:text-[15px] md:text-[16px] leading-[1.75] text-ink m-0">
-                  Ways to notice tension, understand the physical side of stress, and feel more regulated.
+                  Custom, mobile-first business websites, backend customisation, plugin integrations, performance optimisation, and tailored UI components built for easy client management.
                 </p>
               </div>
               <div className="mt-3 md:mt-4 pt-1">
                 <UnderlineLink
-                  href="#approach"
-                  aria-label="Learn more about Body-Oriented Techniques"
+                  href="#contact"
+                  aria-label="Inquire about WordPress development"
                   className="text-primary text-[12.5px] sm:text-[13px] tracking-[0.1em] uppercase"
                 >
-                  Learn more
+                  Get in touch
                 </UnderlineLink>
               </div>
             </div>
 
-            {/* Modality Item 3: EMDR Therapy */}
             <div className="sec8-card-3 flex flex-col items-start py-4 md:py-2">
               <div>
                 <h3 className="font-heading font-light text-[20px] sm:text-[22px] md:text-[25px] leading-[1.3] text-ink mb-[10px]">
-                  EMDR Therapy
+                  Automation &amp; AI Solutions
                 </h3>
                 <p className="font-body font-light text-[14px] sm:text-[15px] md:text-[16px] leading-[1.75] text-ink m-0">
-                  Trauma-focused work, paced carefully with safety and stabilization first.
+                  Production-grade Python automation scripts, browser workflow automation (Selenium, PyAutoGUI), custom chatbots, and voice-enabled interfaces designed to streamline business operations.
                 </p>
               </div>
               <div className="mt-3 md:mt-4 pt-1">
                 <UnderlineLink
-                  href="#approach"
-                  aria-label="Learn more about EMDR Therapy"
+                  href="#contact"
+                  aria-label="Inquire about automation and AI solutions"
                   className="text-primary text-[12.5px] sm:text-[13px] tracking-[0.1em] uppercase"
                 >
-                  Learn more
+                  Automate workflows
                 </UnderlineLink>
               </div>
             </div>
 
-            {/* Modality Item 4: Mindfulness-Based Practices */}
             <div className="sec8-card-4 flex flex-col items-start py-4 md:py-2">
               <div>
                 <h3 className="font-heading font-light text-[20px] sm:text-[22px] md:text-[25px] leading-[1.3] text-ink mb-[10px]">
-                  Mindfulness-Based Practices
+                  Software Testing &amp; QA
                 </h3>
                 <p className="font-body font-light text-[14px] sm:text-[15px] md:text-[16px] leading-[1.75] text-ink m-0">
-                  Tools to slow down, reconnect, and feel more grounded.
+                  Functional and end-to-end automated testing using Selenium, Cucumber, and structured XPath strategies to catch defects early and ensure stable, bug-free releases.
                 </p>
               </div>
               <div className="mt-3 md:mt-4 pt-1">
                 <UnderlineLink
-                  href="#approach"
-                  aria-label="Learn more about Mindfulness-Based Practices"
+                  href="#contact"
+                  aria-label="Inquire about QA automation services"
                   className="text-primary text-[12.5px] sm:text-[13px] tracking-[0.1em] uppercase"
                 >
-                  Learn more
+                  Ensure quality
                 </UnderlineLink>
               </div>
             </div>
-
           </div>
         </div>
       </div>

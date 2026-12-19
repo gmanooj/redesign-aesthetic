@@ -3,27 +3,21 @@
 import React, { useEffect, useRef } from "react";
 import Link from "next/link";
 
-/**
- * Fullscreen mobile drawer with animated multi-level folder transitions,
- * solid token background, focus trapping, and Escape key listener.
- */
 export default function MobileDrawer({
   isOpen,
   onClose,
   activeFolder,
   setActiveFolder,
-  specialtiesLinks,
+  skillsLinks,
   menuButtonRef,
 }) {
   const drawerRef = useRef(null);
 
-  // Prevent background body scrolling when drawer is open, handle Escape & focus trapping
   useEffect(() => {
     if (isOpen) {
       const prevOverflow = document.body.style.overflow;
       document.body.style.overflow = "hidden";
 
-      // Focus first element inside drawer
       const focusable = drawerRef.current?.querySelectorAll(
         'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
       );
@@ -58,7 +52,6 @@ export default function MobileDrawer({
       };
 
       window.addEventListener("keydown", handleKeyDown);
-
       const menuBtn = menuButtonRef?.current;
 
       return () => {
@@ -89,6 +82,8 @@ export default function MobileDrawer({
             force: true,
           });
         }
+      } else {
+        document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth" });
       }
     }
   };
@@ -112,7 +107,6 @@ export default function MobileDrawer({
       aria-label="Mobile navigation menu"
       aria-hidden={!isOpen}
     >
-      {/* Navigation Body */}
       <div
         style={{
           transitionProperty: "opacity, transform",
@@ -124,7 +118,6 @@ export default function MobileDrawer({
         }`}
       >
         {activeFolder === null ? (
-          /* Main Menu */
           <div className="flex flex-col space-y-6 text-left">
             <div>
               <Link
@@ -139,38 +132,37 @@ export default function MobileDrawer({
 
             <div>
               <button
-                onClick={() => setActiveFolder("specialties")}
+                onClick={() => setActiveFolder("skills")}
                 className="font-heading text-[26px] sm:text-[30px] uppercase tracking-[0.06em] text-ink font-light hover:text-accent transition-colors inline-flex items-center gap-2 cursor-pointer"
               >
-                <span>Specialties</span>
+                <span>Skills</span>
                 <span className="text-[20px] font-light text-ink/60 font-sans">&gt;</span>
               </button>
             </div>
 
             <div>
               <Link
-                href="/#approach"
+                href="/#capabilities"
                 scroll={false}
-                onClick={handleDrawerNavClick("approach")}
+                onClick={handleDrawerNavClick("capabilities")}
                 className="font-heading text-[26px] sm:text-[30px] uppercase tracking-[0.06em] text-ink font-light hover:text-accent transition-colors"
               >
-                Approach
+                Capabilities
               </Link>
             </div>
 
             <div>
               <Link
-                href="/#office"
+                href="/#work"
                 scroll={false}
-                onClick={handleDrawerNavClick("office")}
+                onClick={handleDrawerNavClick("work")}
                 className="font-heading text-[26px] sm:text-[30px] uppercase tracking-[0.06em] text-ink font-light hover:text-accent transition-colors"
               >
-                Office
+                Commercial Work
               </Link>
             </div>
           </div>
         ) : (
-          /* Subfolder View */
           <div className="flex flex-col text-left">
             <button
               onClick={() => setActiveFolder(null)}
@@ -181,8 +173,8 @@ export default function MobileDrawer({
             </button>
 
             <div className="flex flex-col space-y-4">
-              {activeFolder === "specialties" &&
-                specialtiesLinks.map((item) => (
+              {activeFolder === "skills" &&
+                skillsLinks.map((item) => (
                   <Link
                     key={item.name}
                     href={item.href.startsWith("#") ? `/${item.href}` : item.href}
@@ -198,15 +190,14 @@ export default function MobileDrawer({
         )}
       </div>
 
-      {/* Bottom Action CTA */}
       <div className="px-4 sm:px-8 pb-8 flex-shrink-0 text-center">
         <Link
-          href="/#booking"
+          href="/#contact"
           scroll={false}
-          onClick={handleDrawerNavClick("booking")}
+          onClick={handleDrawerNavClick("contact")}
           className="btn-sharp-filled inline-block w-full max-w-[280px] text-[13px] font-semibold tracking-[0.14em] text-on-primary uppercase bg-primary border-2 border-primary rounded-none py-3.5 transition-all duration-300 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-primary-hover hover:border-primary-hover hover:-translate-y-[2px] hover:shadow-[0_8px_15px_rgba(168,100,75,0.35)] active:translate-y-0 active:shadow-none cursor-pointer"
         >
-          BOOK NOW
+          LET&apos;S TALK
         </Link>
       </div>
     </div>
